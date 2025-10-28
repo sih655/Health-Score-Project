@@ -1,0 +1,5 @@
+Model,R2_test,MAE_test,best_params
+XGBoost,0.8685253396665809,3.8663257148759613,"{'subsample': 0.6, 'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.05, 'colsample_bytree': 0.6}"
+LightGBM,0.8643980982205921,3.7651651562163533,"{'num_leaves': 15, 'n_estimators': 300, 'min_data_in_leaf': 10, 'learning_rate': 0.05}"
+RandomForest,0.8142929773124209,4.5549001672549005,"{'max_depth': 12, 'max_features': 'log2', 'min_samples_leaf': 1, 'min_samples_split': 4, 'n_estimators': 100}"
+DecisionTree,0.6433749766180621,5.776150195360112,"{'criterion': 'friedman_mse', 'max_depth': 12, 'min_samples_leaf': 5, 'min_samples_split': 2}"
